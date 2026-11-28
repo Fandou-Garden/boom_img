@@ -1,0 +1,422 @@
+{
+  "television": {
+    "arm_files": [
+      "inetpub/wwwroot/Resource/image/arm/television/00.png",
+      "inetpub/wwwroot/Resource/image/arm/television/1/0/game.png",
+      "inetpub/wwwroot/Resource/image/arm/television/1/0/show.png",
+      "inetpub/wwwroot/Resource/image/arm/television/1/1/game.png",
+      "inetpub/wwwroot/Resource/image/arm/television/1/icon.png"
+    ],
+    "ball_references": [
+      {
+        "ball_id": "321",
+        "config": {
+          "ID": "321",
+          "Power": "1",
+          "Radii": "55",
+          "FlyingPartical": "28",
+          "BombPartical": "321",
+          "Crater": "321",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "0",
+          "SpinVA": "0",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "110",
+          "BombSound": "100",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet321.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut321.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/321/crater.png",
+            "exists": true
+          }
+        ]
+      },
+      {
+        "ball_id": "3211",
+        "config": {
+          "ID": "3211",
+          "Power": "1",
+          "Radii": "55",
+          "FlyingPartical": "188",
+          "BombPartical": "321",
+          "Crater": "321",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "0",
+          "SpinVA": "0",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "110",
+          "BombSound": "100",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet3211.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut321.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/321/crater.png",
+            "exists": true
+          }
+        ]
+      },
+      {
+        "ball_id": "3212",
+        "config": {
+          "ID": "3212",
+          "Power": "1",
+          "Radii": "55",
+          "FlyingPartical": "189",
+          "BombPartical": "321",
+          "Crater": "321",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "0",
+          "SpinVA": "0",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "110",
+          "BombSound": "100",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet3212.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut321.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/321/crater.png",
+            "exists": true
+          }
+        ]
+      },
+      {
+        "ball_id": "331",
+        "config": {
+          "ID": "331",
+          "Power": "1.5",
+          "Radii": "65",
+          "FlyingPartical": "29",
+          "BombPartical": "331",
+          "Crater": "331",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "0",
+          "SpinVA": "0",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "109",
+          "BombSound": "099",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet331.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut331.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/331/crater.png",
+            "exists": true
+          }
+        ]
+      },
+      {
+        "ball_id": "881",
+        "config": {
+          "ID": "881",
+          "Power": "1.5",
+          "Radii": "65",
+          "FlyingPartical": "111",
+          "BombPartical": "331",
+          "Crater": "331",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "0",
+          "SpinVA": "0",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "109",
+          "BombSound": "099",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet881.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut331.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/331/crater.png",
+            "exists": true
+          }
+        ]
+      }
+    ],
+    "note": "文件存在检查不等同于已运行验证；FlyingPartical引用另需追踪加载器。"
+  },
+  "brick": {
+    "arm_files": [
+      "inetpub/wwwroot/Resource/image/arm/brick/00.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/1/0/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/1/0/show.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/1/1/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/1/icon.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/3/0/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/3/0/show.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/3/1/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/3/icon.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/5/0/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/5/0/show.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/5/1/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/5/icon.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/7/0/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/7/0/show.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/7/1/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/7/icon.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/9/0/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/9/0/show.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/9/1/game.png",
+      "inetpub/wwwroot/Resource/image/arm/brick/9/icon.png"
+    ],
+    "ball_references": [
+      {
+        "ball_id": "381",
+        "config": {
+          "ID": "381",
+          "Power": "1",
+          "Radii": "55",
+          "FlyingPartical": "27",
+          "BombPartical": "381",
+          "Crater": "381",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "90",
+          "SpinVA": "0.96",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "116",
+          "BombSound": "107",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet381.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut381.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/381/crater.png",
+            "exists": true
+          }
+        ]
+      },
+      {
+        "ball_id": "3811",
+        "config": {
+          "ID": "3811",
+          "Power": "1",
+          "Radii": "55",
+          "FlyingPartical": "168",
+          "BombPartical": "381",
+          "Crater": "381",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "90",
+          "SpinVA": "0.96",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "116",
+          "BombSound": "107",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet3811.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut381.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/381/crater.png",
+            "exists": true
+          }
+        ]
+      },
+      {
+        "ball_id": "3812",
+        "config": {
+          "ID": "3812",
+          "Power": "1",
+          "Radii": "55",
+          "FlyingPartical": "169",
+          "BombPartical": "381",
+          "Crater": "381",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "90",
+          "SpinVA": "0.96",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "116",
+          "BombSound": "107",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet3812.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut381.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/381/crater.png",
+            "exists": true
+          }
+        ]
+      },
+      {
+        "ball_id": "391",
+        "config": {
+          "ID": "391",
+          "Power": "1.5",
+          "Radii": "65",
+          "FlyingPartical": "26",
+          "BombPartical": "391",
+          "Crater": "391",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "0",
+          "SpinVA": "0",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "113",
+          "BombSound": "105",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet391.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut391.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/391/crater.png",
+            "exists": true
+          }
+        ]
+      },
+      {
+        "ball_id": "951",
+        "config": {
+          "ID": "951",
+          "Power": "1.5",
+          "Radii": "65",
+          "FlyingPartical": "125",
+          "BombPartical": "391",
+          "Crater": "391",
+          "AttackResponse": "0",
+          "IsSpin": "false",
+          "SpinV": "0",
+          "SpinVA": "0",
+          "Amount": "1",
+          "Wind": "240",
+          "DragIndex": "1",
+          "Weight": "70",
+          "Shake": "true",
+          "ShootSound": "113",
+          "BombSound": "105",
+          "ActionType": "0",
+          "Mass": "10"
+        },
+        "files": [
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/bullet/bullet951.swf",
+            "exists": true
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/blastout/blastOut391.swf",
+            "exists": false
+          },
+          {
+            "path": "inetpub/wwwroot/Resource/image/bomb/crater/391/crater.png",
+            "exists": true
+          }
+        ]
+      }
+    ],
+    "note": "文件存在检查不等同于已运行验证；FlyingPartical引用另需追踪加载器。"
+  }
+}

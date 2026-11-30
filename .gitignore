@@ -9,3 +9,7 @@ inetpub/wwwroot/gunny/attachfile/
 Server/Road/logs/
 Server/Road/GameServerScripts.pdb
 Server/Road/GameServerScripts.dll
+
+# macOS 系统文件
+.DS_Store
+**/.DS_Store
